@@ -16,7 +16,7 @@
 
 | کار | انتخاب پیشنهادی | دلیل |
 |---|---|---|
-| متن فارسی | [instagram-agent-fa](https://github.com/omidkhavari1708-pixel/instagram-agent-fa) | نیم‌فاصله را نگه می‌دارد، کتابی را گفتاری می‌کند، و پیشوند `insta-` با بستهٔ دیگری تداخل ندارد |
+| متن فارسی | [instagram-agent-fa](https://github.com/omidkhavari1708-pixel/instagram-agent-fa) | نیم‌فاصله را نگه می‌دارد، کتابی را گفتاری می‌کند، و پیشوند <code dir="ltr">insta-</code> با بستهٔ دیگری تداخل ندارد |
 | ویدیو با زیرنویس فارسی (مک و لینوکس) | [persian-reel](https://github.com/aradazr/persian-reel) | زیرنویس فارسی هماهنگ با صدا به‌صورت پیش‌فرض |
 | ویدیو روی ویندوز، یا با سبک اختصاصی | [Arta Edit Studio](https://github.com/Jenesyx/arta-edit-studio) | روی ویندوز تست شده و سبک را از مودبورد خودت می‌گیرد |
 | ویدیو بدون فیلم سلفی | [HyperFrames](https://github.com/heygen-com/hyperframes) | انیمیشن و موشن‌گرافیک از متن |
